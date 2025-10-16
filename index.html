@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rompecabezas de Perritos</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <header class="header">
+        <h1>Rompecabezas de Perritos</h1>
+        <p>
+          Ordena las piezas para revelar la imagen del perrito. Arrastra una
+          pieza sobre otra o toca dos piezas para intercambiarlas y pulsa el
+          botón de mezclar si quieres intentarlo de nuevo.
+        </p>
+      </header>
+      <section class="game-panel">
+        <div class="controls">
+          <button id="shuffle" class="btn" type="button">Mezclar piezas</button>
+          <p id="moves" class="status" aria-live="polite">Movimientos: 0</p>
+        </div>
+        <div
+          id="puzzle-board"
+          class="puzzle-board"
+          aria-label="Rompecabezas con piezas intercambiables"
+          role="group"
+        ></div>
+        <div id="success" class="success" role="status" aria-live="assertive">
+          ¡Excelente! ¡Has armado al perrito!
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <small>Imagen ilustrada de un perrito creada especialmente para este juego.</small>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
+
